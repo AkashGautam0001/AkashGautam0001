@@ -165,15 +165,18 @@ Founding member and technical lead of the college coding club.
 
 ---
 
-## 📊 GitHub Stats
+## 📊 GitHub at a Glance
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AkashGautam0001&show_icons=true&hide_border=true&bg_color=0d1117&title_color=2563EB&icon_color=7C3AED&text_color=c9d1d9&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AkashGautam0001&layout=compact&hide_border=true&bg_color=0d1117&title_color=2563EB&text_color=c9d1d9" alt="Top languages" />
+  <a href="https://github.com/AkashGautam0001?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAkashGautam0001&query=%24.public_repos&label=Public%20repos&logo=github&color=2563EB&style=for-the-badge" alt="Public repositories" /></a>
+  <a href="https://github.com/AkashGautam0001?tab=followers"><img src="https://img.shields.io/github/followers/AkashGautam0001?label=Followers&logo=github&color=7C3AED&style=for-the-badge" alt="Followers" /></a>
+  <a href="https://github.com/AkashGautam0001"><img src="https://img.shields.io/github/stars/AkashGautam0001?affiliations=OWNER&label=Stars%20earned&logo=github&color=0F766E&style=for-the-badge" alt="Stars earned" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AkashGautam0001&bg_color=0d1117&color=2563EB&line=7C3AED&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <a href="https://github.com/AkashGautam0001">
+    <img src="https://ghchart.rshah.org/2563EB/AkashGautam0001" alt="Akash's GitHub contribution chart" width="90%" />
+  </a>
 </p>
 
 ---
