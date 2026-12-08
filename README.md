@@ -1,188 +1,174 @@
-<h1 align="center">Akash Gautam</h1>
+<h1 align="center">Hi, I'm Akash Gautam 👋</h1>
 
 <p align="center">
-  <b>Backend &amp; Applied AI Engineer</b><br>
-  I build billing, payment, and real-time systems that stay correct under failure,<br>
-  and LLM applications I can measure.
+  <strong>Backend Engineer · Applied AI Engineer · Distributed Systems</strong>
 </p>
 
 <p align="center">
-  <a href="https://akashgautam.in"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-akashgautam.in-0F766E?style=flat-square"></a>
-  <a href="https://linkedin.com/in/akashgautam01"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-akashgautam01-0A66C2?style=flat-square"></a>
-  <a href="mailto:akashgautam01584@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-get%20in%20touch-555555?style=flat-square"></a>
+  I build reliable backend systems, distributed services, and practical AI applications.
+</p>
+
+<p align="center">
+  <a href="https://akashgautam.in"><img src="https://img.shields.io/badge/Portfolio-Visit-0F766E?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://linkedin.com/in/akashgautam01"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:akashgautam01584@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-## At a glance
+## 👨‍💻 About Me
 
-- Software Engineer at **JPR Technosoft LLP** (joined as an intern, now owning core backend systems)
-- Backend for **Feelzy**, a consultation platform with roughly **200K users** and **3K daily active users**
-- Shipped **AI features in production**: a subscription AI chat and an AI assistant for platform admins
-- Building **evaluated, measurable AI systems** in public: RAG, agents, and an LLM gateway
-- Open to **backend and applied AI engineering roles** (Noida, remote, or hybrid)
+I'm a Software Engineer at **JPR Technosoft LLP**, focused on backend engineering and applied AI. I enjoy designing APIs, building service-oriented systems, solving production reliability problems, and integrating LLMs into useful applications.
 
----
+**Interests**
 
-## What I focus on
-
-| Area | What it means in practice |
-|---|---|
-| **Correctness under failure** | Call billing, wallet deductions, and payment webhooks that stay accurate through disconnects, retries, and duplicate events |
-| **Real-time systems** | Socket.IO communication for live call state, chat, and wallet updates |
-| **Applied AI** | RAG pipelines, agent workflows, prompt evaluation, and guardrails such as injection detection and output QA |
-| **Reliability and operations** | Queues and background jobs, Redis caching, MongoDB aggregation tuning, and production debugging on AWS |
+- Backend architecture, API design, and distributed systems
+- Reliable payment, wallet, and transaction workflows
+- Real-time communication and asynchronous processing
+- LLM applications, RAG, AI agents, and evaluation
+- Production operations, observability, and cloud infrastructure
 
 ---
 
-## Featured work
+## 🚀 Featured Projects
 
-### AI and LLM
+A focused selection of my work across AI engineering, backend systems, and distributed architectures.
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**QueryMind-Backend**](https://github.com/AkashGautam0001/QueryMind-Backend) | RAG backend with retrieval over a document store and LLM answers via Claude and OpenAI APIs <!-- Add: evaluation results, chunking and retrieval approach, architecture diagram --> | Python, PostgreSQL |
-| [**Smart-Support-AI-Agent**](https://github.com/AkashGautam0001/Smart-Support-AI-Agent) | Multi-agent support-ticket pipeline: prompt-injection guard, ticket analyzer (intent, sentiment, routing), response generator, automated QA, and a prompt-optimization loop <!-- Add: measured routing accuracy and injection-catch rate --> | Python, Streamlit, Claude |
-| [**AI-Coding-Agent-Backend**](https://github.com/AkashGautam0001/AI-Coding-Agent-Backend) | Backend for an AI coding agent <!-- Add: what it does, permissions and sandboxing, demo --> | Python |
-| [**Autonomous-Code-Reviewer-AI-Agent**](https://github.com/AkashGautam0001/Autonomous-Code-Reviewer-AI-Agent) | Agent that reviews code and reports findings | Python |
-| [**Learning-RAGAS-Engine**](https://github.com/AkashGautam0001/Learning-RAGAS-Engine) | RAG evaluation experiments with RAGAS metrics | Python |
-| [**Prompt-A-B-Harness-Learning-Project**](https://github.com/AkashGautam0001/Prompt-A-B-Harness-Learning-Project) | Harness for comparing prompt versions side by side | Python |
+### 🤖 AI & LLM Engineering
 
-### Backend and systems
+#### [AI Coding Agent Backend](https://github.com/AkashGautam0001/ai-coding-agent-backend)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**airbnb-microservices**](https://github.com/AkashGautam0001/airbnb-microservices) | Hotel-booking backend as microservices: hotel, booking, notification, and a Go auth service <!-- Add: architecture diagram, booking request flow, how to run --> | TypeScript, Go |
-| [**Leetcode-Microservices**](https://github.com/AkashGautam0001/Leetcode-Microservices-SubmissionService) | Code-judge style system split into problem, submission, and evaluation services | TypeScript |
-| [**Url-Shortner-Backend**](https://github.com/AkashGautam0001/Url-Shortner-Backend) | URL shortener backend | TypeScript |
-| [**Learning-Terraform**](https://github.com/AkashGautam0001/Learning-Terraform) | Terraform practice on AWS | HCL |
+A Python-based coding agent that reads and modifies project files, executes shell commands, manages long-running jobs, and requires human approval for sensitive actions.
 
-### In progress
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=flat-square&logo=jinja&logoColor=white)
 
-- **AI Gateway & Reliability Layer.** One API across LLM providers, with fallback, circuit breakers, rate limits, budgets, caching, and cost tracking, tested with a fault-injecting provider and published load results. <!-- Add the repo link when it exists -->
-- **Interview Forge.** Evidence-cited company and job reports with claim verification and an "Unknown" category, backed by an evaluation harness with a CI gate. <!-- Add the repo link when it exists -->
+#### [LLM Reliability Gateway](https://github.com/AkashGautam0001/llm-reliability-gateway)
 
----
+A production-oriented LLM gateway with a unified OpenAI-compatible API, intelligent model routing, provider fallback, circuit breakers, retries, rate limiting, caching, and cost tracking.
 
-<details>
-<summary><b>Professional work: JPR Technosoft LLP</b></summary>
-
-<br>
-
-**Software Engineer** (Mar 2025 – present) · **Software Engineer Intern** (Dec 2024 – Feb 2025)
-Product: **Feelzy**, a consultation platform (about 200K users, about 3K daily active users)
-
-| Area | What I built or improved |
-|---|---|
-| **Call billing** | Raised billing accuracy from about **70% to 99%** by finding and fixing edge cases across call lifecycle, connection states, disconnections, and duration tracking <!-- Verify the baseline figure and how accuracy was measured --> |
-| **Payments** | Re-engineered the payment engine into a modular design with multiple payment gateways, payment verification, and webhook processing <!-- Add: number of gateways, idempotency approach --> |
-| **Billing engine and payouts** | Built the consultation billing engine (usage calculation, wallet deductions, transaction workflows) and the professional payout system |
-| **Real-time layer** | Designed the Socket.IO communication layer for call and chat events |
-| **Applied AI** | Built a subscription-based AI chat experience, and an AI assistant in the admin panel that answers questions and suggests actions from platform data |
-| **Messaging** | Integrated the WhatsApp Business API for campaigns and support, with admin management |
-| **Scoring** | Built the professional scoring system for platform-level evaluation |
-| **Production engineering** | MongoDB aggregation tuning, Redis caching, BullMQ background jobs, analytics, and production debugging on AWS, Nginx, and PM2 |
-| **Intern period** | Built the real-time chat engine and a centralized notification system supporting 200+ notification events and user segments |
-
-*Employer code is private. Descriptions are high-level and exclude company data.*
-
-</details>
-
-<details>
-<summary><b>How I build</b></summary>
-
-<br>
-
-- **Correctness first.** For anything involving money or state, I design for the failure cases first: duplicates, retries, partial failures, and reconciliation.
-- **Measure before claiming.** I use golden datasets, ablations, and cost and latency numbers to justify AI design choices instead of relying on demos.
-- **Security before generation.** In AI workflows I place input guards and output checks around the model, treat retrieved content as untrusted, and keep secrets out of code and logs.
-- **Simple until proven otherwise.** I add a tool or abstraction only when I can name the problem it solves.
-- **Document the decisions.** Architecture diagrams, trade-offs, and limitations belong in the README.
-
-</details>
-
-<details>
-<summary><b>Tech stack</b></summary>
-
-<br>
-
-**Backend**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white)
-
-**Data and queues**
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-queues-555555?style=flat-square)
 
-**AI and LLM**
-![LLM APIs](https://img.shields.io/badge/LLM%20APIs-OpenAI%20%7C%20Claude-555555?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-retrieval%20%26%20evaluation-555555?style=flat-square)
-![Agents](https://img.shields.io/badge/Agents-workflows%20%26%20tool%20use-555555?style=flat-square)
-![Neo4j](https://img.shields.io/badge/Neo4j-GraphRAG-4581C3?style=flat-square&logo=neo4j&logoColor=white)
+#### [LLM SDK Wrapper](https://github.com/AkashGautam0001/llm-sdk-wrapper)
 
-**Cloud and DevOps**
-![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3-232F3E?style=flat-square)
+A Python wrapper for the Anthropic SDK with automatic retries, exponential backoff, sync and async APIs, and streaming responses.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
+
+#### [Smart Support AI Agent](https://github.com/AkashGautam0001/smart-support-ai-agent)
+
+An AI-powered customer support platform that analyzes tickets, blocks prompt injection, routes queries, generates responses, and runs response-quality checks using Claude and Streamlit.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic_Claude-191919?style=flat-square&logo=anthropic&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+### ⚙️ Backend & Distributed Systems
+
+#### [LeetCode Microservices](https://github.com/AkashGautam0001/leetcode-microservices)
+
+A LeetCode-style online judge backend built as TypeScript microservices, with Express 5, MongoDB, Redis/BullMQ job queues, and sandboxed Docker code execution.
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
-**Frontend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+#### [Airbnb Microservices](https://github.com/AkashGautam0001/airbnb-microservices)
 
-<!-- Only keep badges for tools you can discuss in an interview. Add LangGraph, vector databases, etc. once you have built with them. -->
+A production-style Airbnb clone built with TypeScript and Go microservices, featuring booking, authentication, and independently deployable services.
 
-</details>
-
-<details>
-<summary><b>Certifications</b></summary>
-
-<br>
-
-- **Neo4j & Generative AI** (Neo4j, 2026)
-- **Claude with Amazon Bedrock** (Anthropic, Claude Academy, 2026)
-
-Additional coursework: GenAI and agentic AI with Python and JavaScript, FastAPI with GenAI, and system design (Chai Aur Code, Udemy, Design Gurus).
-
-</details>
-
-<details>
-<summary><b>Writing</b></summary>
-
-<br>
-
-I write about what I build and learn on [LinkedIn](https://linkedin.com/in/akashgautam01). Recent topics:
-
-- RAG chunking strategies and why measuring retrieval separately from generation matters
-- Agent memory: working, semantic, episodic, and procedural, and why memory is an attack surface
-- How LLM weights are stored in memory: FP32, FP16, and quantization
-- Graph databases and GraphRAG with Neo4j
-- Distributed systems and database fundamentals: CAP theorem, normalization
-
-</details>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
 ---
 
-## Currently
+## 💼 Professional Experience
 
-- Building the **AI Gateway** and **Interview Forge** with published evaluation and reliability results
-- Deepening **system design**, **cloud and DevOps**, and **applied AI** skills
-- Looking for a **backend or applied AI engineering role** where correctness, reliability, and measurement matter
+### Software Engineer — JPR Technosoft LLP
+**December 2024 – Present**
+
+Backend engineering on **Feelzy**, a consultation platform.
+
+- Built backend workflows for consultation billing, wallet deductions, transactions, and professional payouts
+- Integrated payment gateways with payment verification and webhook processing
+- Developed real-time communication features using Socket.IO
+- Implemented Redis caching and BullMQ background jobs
+- Built AI-powered chat and an admin-facing AI assistant
+- Worked on MongoDB aggregation, analytics, notifications, and production debugging
+- Supported deployments and operations using AWS, Nginx, and PM2
+
+<sub>Details are summarized at a high level; proprietary implementation and company data are not included.</sub>
 
 ---
 
-## Contact
+## 🛠️ Tech Stack
 
-**Portfolio:** [akashgautam.in](https://akashgautam.in) &nbsp;·&nbsp; **LinkedIn:** [linkedin.com/in/akashgautam01](https://linkedin.com/in/akashgautam01) &nbsp;·&nbsp; **Email:** [akashgautam01584@gmail.com](mailto:akashgautam01584@gmail.com)
+**Languages**<br>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
 
-<!--
-Optional: add GitHub activity cards later. Third-party stats images can break or be rate-limited, so the profile's own
-contribution graph below already shows your activity. Add cards only if you want them and check that they load.
--->
+**Backend & APIs**<br>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+
+**Databases & Messaging**<br>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/BullMQ-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="BullMQ" />
+
+**Applied AI**<br>
+<img src="https://img.shields.io/badge/Anthropic-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic" />
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+<img src="https://img.shields.io/badge/RAG-555555?style=for-the-badge" alt="RAG" />
+<img src="https://img.shields.io/badge/AI_Agents-555555?style=for-the-badge" alt="AI Agents" />
+
+**Cloud & DevOps**<br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+
+**Frontend**<br>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+
+---
+
+## 🎓 Education
+
+**B.Tech — Computer Science & Engineering**<br>
+Sunderdeep Engineering College, Dasna, Ghaziabad<br>
+2021 – 2025 · CGPA: 8.15
+
+---
+
+## 📜 Certifications
+
+- Neo4j & Generative AI — Neo4j (2026)
+- Claude with Amazon Bedrock — Anthropic, Claude Academy (2026)
+
+---
+
+## 🌱 Currently Learning & Building
+
+- Reliable, production-oriented LLM applications and agent workflows
+- System design, distributed systems, and backend architecture
+- Cloud infrastructure and DevOps (Kubernetes, Terraform)
+
+---
+
+<p align="center">
+  <i>Building reliable systems. Engineering practical AI. Learning every day.</i>
+</p>
