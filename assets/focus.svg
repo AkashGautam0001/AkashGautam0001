@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="373" height="38" viewBox="0 0 373 38" role="img" aria-label="Focus: Applied AI and Distributed Systems">
+<title>Focus: Applied AI &amp; Distributed Systems</title>
+<style>
+.in{opacity:0;animation:in .7s ease .5s forwards}
+.ring{animation:pulse 3.6s ease-in-out infinite}
+@keyframes in{to{opacity:1}}
+@keyframes pulse{0%,100%{stroke:#A855F7;stroke-opacity:.35}50%{stroke:#A855F7;stroke-opacity:.9}}
+@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}.ring{animation:none}}
+</style>
+<g class="in">
+<rect class="ring" x="1" y="1" width="371" height="36" rx="18.0" fill="#A855F7" fill-opacity=".08" stroke="#A855F7" stroke-opacity=".5" stroke-width="1.2"/>
+<g transform="translate(16,10.0) scale(0.75)" fill="none" stroke="#A855F7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0-2 0"/><path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0-10 0"/><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0-18 0"/></g>
+<text x="43" y="24.0" textLength="50" lengthAdjust="spacingAndGlyphs" fill="#A855F7" style="font:700 14px 'Segoe UI Variable','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',system-ui,sans-serif;letter-spacing:1.2px">FOCUS</text>
+<text x="105" y="24.5" textLength="250" lengthAdjust="spacingAndGlyphs" fill="#8B949E" style="font:500 16px 'Segoe UI Variable','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',system-ui,sans-serif">Applied AI &amp; Distributed Systems</text>
+</g></svg>

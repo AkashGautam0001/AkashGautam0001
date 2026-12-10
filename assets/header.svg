@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="">
+<defs>
+  <clipPath id="card"><rect width="1200" height="200" rx="24"/></clipPath>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#E6EDF3"/></pattern>
+  <radialGradient id="fade" cx="50%" cy="50%" r="65%"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+  <mask id="dotmask"><rect width="1200" height="200" fill="url(#fade)"/></mask>
+  <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <linearGradient id="edge" x1="0" x2="1"><stop offset="0" stop-color="#14B8A6"/><stop offset=".5" stop-color="#3B82F6"/><stop offset="1" stop-color="#A855F7"/></linearGradient>
+</defs>
+<style>
+  .card{opacity:0;animation:show 1s ease forwards}
+  .a{animation:driftA 14s ease-in-out infinite alternate}
+  .b{animation:driftB 17s ease-in-out infinite alternate}
+  .c{animation:driftC 12s ease-in-out infinite alternate}
+  .sw{animation:sweep 7s ease-in-out 1s infinite}
+  @keyframes show{to{opacity:1}}
+  @keyframes driftA{from{transform:translate(0,0)}to{transform:translate(260px,40px)}}
+  @keyframes driftB{from{transform:translate(0,0)}to{transform:translate(-280px,-30px)}}
+  @keyframes driftC{from{transform:translate(0,0)}to{transform:translate(160px,-50px)}}
+  @keyframes sweep{0%{transform:translateX(-500px)}60%,100%{transform:translateX(1300px)}}
+  @media (prefers-reduced-motion:reduce){.card{animation:none;opacity:1}.a,.b,.c,.sw{animation:none}}
+</style>
+<g class="card">
+  <g clip-path="url(#card)">
+    <rect width="1200" height="200" fill="#0B0F17"/>
+    <g filter="url(#blur)">
+      <g class="a"><ellipse cx="220" cy="120" rx="220" ry="90" fill="#0F766E" opacity=".75"/></g>
+      <g class="b"><ellipse cx="900" cy="80" rx="260" ry="95" fill="#7C3AED" opacity=".7"/></g>
+      <g class="c"><ellipse cx="560" cy="150" rx="240" ry="80" fill="#2563EB" opacity=".7"/></g>
+    </g>
+    <rect width="1200" height="200" fill="url(#dots)" opacity=".14" mask="url(#dotmask)"/>
+    <g class="sw"><rect x="0" y="-40" width="420" height="280" fill="url(#sweep)" transform="skewX(-20)"/></g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="199" rx="23.5" fill="none" stroke="#fff" stroke-opacity=".08"/>
+  <rect x="80" y="198" width="1040" height="2" rx="1" fill="url(#edge)" opacity=".8"/>
+</g>
+</svg>
