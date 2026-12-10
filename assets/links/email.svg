@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="81" height="32" viewBox="0 0 81 32" role="img" aria-label="Email">
+<title>Email</title>
+<style>.in{opacity:0;animation:in .6s ease 0.39s forwards}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}}</style>
+<g class="in">
+<g transform="translate(1,5) scale(0.92)" fill="none" stroke="#F97316" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="m3 7l9 6l9-6"/></g>
+<text x="31" y="22.5" textLength="48" lengthAdjust="spacingAndGlyphs" fill="#F97316" style="font:600 18px 'Segoe UI Variable','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',system-ui,sans-serif">Email</text>
+</g></svg>
