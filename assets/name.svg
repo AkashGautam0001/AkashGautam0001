@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="72" viewBox="0 0 640 72" role="img" aria-label="Hey, I'm Akash Gautam">
+<title>Hey, I'm Akash Gautam</title>
+<defs>
+  <style>
+    @font-face{font-family:'SG';font-weight:700;src:url(data:font/woff2;base64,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) format('woff2')}
+    text{font-family:'SG','Space Grotesk','Segoe UI',system-ui,sans-serif;font-weight:700;font-size:46px}
+    @media (prefers-reduced-motion:reduce){.wipe{display:none}}
+  </style>
+  <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="255" y1="0" x2="570" y2="0" spreadMethod="reflect">
+    <stop offset="0" stop-color="#14B8A6"/>
+    <stop offset=".5" stop-color="#3B82F6"/>
+    <stop offset="1" stop-color="#A855F7"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="0 0;315 0;630 0" dur="6s" repeatCount="indefinite"/>
+  </linearGradient>
+  <clipPath id="reveal"><rect x="0" y="0" height="72" width="640">
+    <animate attributeName="width" from="0" to="640" dur="1.3s" begin="0.2s" fill="freeze" calcMode="spline" keySplines=".2 .7 .2 1" keyTimes="0;1"/>
+  </rect></clipPath>
+</defs>
+<g clip-path="url(#reveal)">
+  <text x="320" y="51" text-anchor="middle"><tspan fill="#8B949E">Hey, I'm </tspan><tspan fill="url(#g)">Akash Gautam</tspan></text>
+</g>
+</svg>
