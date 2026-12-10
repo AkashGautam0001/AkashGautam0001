@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" width="100%" alt="" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=42&duration=1600&pause=1000&color=4F6BED&center=true&vCenter=true&repeat=false&width=620&height=66&lines=Hey%2C+I%27m+Akash+Gautam" alt="Hey, I'm Akash Gautam" />
+<img src="assets/name.svg" height="72" alt="Hey, I'm Akash Gautam" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=8B949E&center=true&vCenter=true&width=620&height=34&lines=Software+Engineer+%C2%B7+Applied+AI+Engineer;Applied+AI+%26+Distributed+Systems;LLM+applications+I+can+measure" alt="Software Engineer · Applied AI Engineer" />
 
