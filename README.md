@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0F766E,50:2563EB,100:7C3AED&section=header&animation=fadeIn" width="100%" alt="" />
+<img src="assets/header.svg" width="100%" alt="" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=42&duration=1600&pause=1000&color=4F6BED&center=true&vCenter=true&repeat=false&width=620&height=66&lines=Hey%2C+I%27m+Akash+Gautam" alt="Hey, I'm Akash Gautam" />
 
@@ -9,16 +9,10 @@
 I build systems that stay correct when things fail, and AI features that real users rely on.
 
 <p>
-  <a href="https://www.akashgautam.in"><img src="https://api.iconify.design/lucide/globe.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>Portfolio</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/akashgautam01/"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>LinkedIn</b></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:akashgautam01584@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>Email</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://drive.google.com/file/d/1w2YACtpUxnfbS4RHEP05fjG9-51JhAro/view?usp=sharing"><img src="https://api.iconify.design/lucide/file-text.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>Resume</b></a>
+  <a href="https://www.akashgautam.in"><img src="assets/links/portfolio.svg" height="32" alt="Portfolio" /></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/akashgautam01/"><img src="assets/links/linkedin.svg" height="32" alt="LinkedIn" /></a> &nbsp;&nbsp; <a href="mailto:akashgautam01584@gmail.com"><img src="assets/links/email.svg" height="32" alt="Email" /></a> &nbsp;&nbsp; <a href="https://drive.google.com/file/d/1w2YACtpUxnfbS4RHEP05fjG9-51JhAro/view?usp=sharing"><img src="assets/links/resume.svg" height="32" alt="Resume" /></a>
 </p>
 
-<sub><img src="https://api.iconify.design/lucide/crosshair.svg?color=%238B949E&height=16" width="16" height="16" alt="" />&nbsp;<b>FOCUS</b> &nbsp; Applied AI &amp; Distributed Systems &nbsp;·&nbsp; <img src="https://api.iconify.design/lucide/map-pin.svg?color=%238B949E&height=16" width="16" height="16" alt="" />&nbsp;<b>BASED IN</b> &nbsp; Ghaziabad, India</sub>
+<img src="assets/focus.svg" height="38" alt="Focus: Applied AI &amp; Distributed Systems" />
 
 </div>
 
@@ -65,11 +59,11 @@ I enjoy working across the whole system: APIs, queues and databases, real-time i
 
 I'm open to **Software Engineer and Applied AI roles**, and always happy to talk about AI systems, distributed systems, or anything real-time.
 
-<a href="https://www.akashgautam.in"><img src="https://api.iconify.design/lucide/globe.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/akashgautam01/"><img src="https://api.iconify.design/lucide/linkedin.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:akashgautam01584@gmail.com"><img src="https://api.iconify.design/lucide/mail.svg?color=%2358A6FF&height=16" width="16" height="16" alt="" />&nbsp;<b>Email</b></a>
+<a href="https://www.akashgautam.in"><img src="assets/links/portfolio.svg" height="32" alt="Portfolio" /></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/akashgautam01/"><img src="assets/links/linkedin.svg" height="32" alt="LinkedIn" /></a> &nbsp;&nbsp; <a href="mailto:akashgautam01584@gmail.com"><img src="assets/links/email.svg" height="32" alt="Email" /></a>
 
 <br>
 
 <div align="center">
   <sub>Thanks for stopping by. Keep building, keep measuring.</sub>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=90&color=0:7C3AED,50:2563EB,100:0F766E&section=footer&animation=fadeIn" width="100%" alt="" />
+  <img src="assets/footer.svg" width="100%" alt="" />
 </div>
