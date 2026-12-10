@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="32" viewBox="0 0 115 32" role="img" aria-label="Portfolio">
+<title>Portfolio</title>
+<style>.in{opacity:0;animation:in .6s ease 0.15s forwards}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}@media (prefers-reduced-motion:reduce){.in{animation:none;opacity:1}}</style>
+<g class="in">
+<g transform="translate(1,5) scale(0.92)" fill="none" stroke="#10B3A3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0-18 0m.6-3h16.8M3.6 15h16.8"/><path d="M11.5 3a17 17 0 0 0 0 18m1-18a17 17 0 0 1 0 18"/></g>
+<text x="31" y="22.5" textLength="82" lengthAdjust="spacingAndGlyphs" fill="#10B3A3" style="font:600 18px 'Segoe UI Variable','Segoe UI',-apple-system,BlinkMacSystemFont,'Inter',system-ui,sans-serif">Portfolio</text>
+</g></svg>
