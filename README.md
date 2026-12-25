@@ -46,7 +46,6 @@ I enjoy working across the whole system: APIs, queues and databases, real-time i
 
 | Project | What it does |
 | :--- | :--- |
-| [**LLM Reliability Gateway**](https://github.com/AkashGautam0001/llm-reliability-gateway) | OpenAI-compatible gateway for multiple LLM providers, tested against injected faults. *In progress.* |
 | [**QueryMind AI**](https://github.com/AkashGautam0001/querymind-ai) | RAG over PDFs, Word and web pages, with hybrid retrieval, reranking, evaluation and semantic caching. |
 | [**SmartSupport AI Agent**](https://github.com/AkashGautam0001/smart-support-ai-agent) | Support pipeline on Claude that screens for prompt injection, routes tickets and checks reply quality. |
 | [**AI Coding Agent**](https://github.com/AkashGautam0001/ai-coding-agent-backend) | LangGraph agent that edits files and runs commands, with human approval and audit logs. |
