@@ -1,68 +1,58 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="" />
+<img src="assets/hero.svg" width="100%" alt="Akash Gautam, Software Engineer II. I build AI products with RAG and agentic workflows, and backend systems that stay correct under failure." />
 
-<img src="assets/name.svg" height="72" alt="Hey, I'm Akash Gautam" />
+<a href="https://www.akashgautam.in"><img src="assets/links/portfolio.svg" height="38" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/akashgautam01/"><img src="assets/links/linkedin.svg" height="38" alt="LinkedIn" /></a>
+<a href="mailto:akashgautam01584@gmail.com"><img src="assets/links/email.svg" height="38" alt="Email" /></a>
+<a href="https://drive.google.com/file/d/15Z0r87NgZj7gYdbWAuX49j6Z-QO2nVXq/view?usp=sharing"><img src="assets/links/resume.svg" height="38" alt="Resume" /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=8B949E&center=true&vCenter=true&width=620&height=34&lines=Software+Engineer+%C2%B7+Applied+AI+Engineer;Applied+AI+%26+Distributed+Systems;LLM+applications+I+can+measure" alt="Software Engineer · Applied AI Engineer" />
+</div>
 
-I build systems that stay correct when things fail, and AI features that real users rely on.
+### Work at JPR Technosoft
 
-<p>
-  <a href="https://www.akashgautam.in"><img src="assets/links/portfolio.svg" height="32" alt="Portfolio" /></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/akashgautam01/"><img src="assets/links/linkedin.svg" height="32" alt="LinkedIn" /></a> &nbsp;&nbsp; <a href="mailto:akashgautam01584@gmail.com"><img src="assets/links/email.svg" height="32" alt="Email" /></a> &nbsp;&nbsp; <a href="https://drive.google.com/file/d/1w2YACtpUxnfbS4RHEP05fjG9-51JhAro/view?usp=sharing"><img src="assets/links/resume.svg" height="32" alt="Resume" /></a>
+<p align="center">
+<img src="assets/work/now.svg" width="412" alt="Now, as Software Engineer II: working on two products, a projects platform (Scaler Projects) and a learning management system, and on AI with RAG and agentic workflows." />
+<img src="assets/work/billing.svg" width="412" alt="Feelzy: raised call-billing accuracy from about 70% to 99%+ by rebuilding the call lifecycle and making billing idempotent." />
 </p>
 
-<img src="assets/focus.svg" height="38" alt="Focus: Applied AI &amp; Distributed Systems" />
+<p align="center">
+<img src="assets/work/realtime.svg" width="412" alt="Feelzy: about 85% fewer stuck calls after rewriting the Socket.IO layer. Call and payment support tickets fell by about 90%." />
+<img src="assets/work/ai.svg" width="412" alt="Feelzy: AI admin assistant with 6 expert agents, read-only tools, PII masking and token budgets, plus a subscription AI chat." />
+</p>
 
-</div>
+### Projects
 
-<br>
+<a href="https://relaybreaker.com/"><img src="assets/projects/relaybreaker.svg" width="100%" alt="RelayBreaker, my featured project: an LLM gateway that retries, switches provider and keeps every API key within its budget. Private repo, see relaybreaker.com." /></a>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=900&pause=1000&color=4F6BED&vCenter=true&repeat=false&width=400&height=40&lines=About+me" alt="About me" />
+<p align="center">
+<a href="https://github.com/AkashGautam0001/querymind-ai"><img src="assets/projects/querymind.svg" width="412" alt="QueryMind AI: question answering over PDF, Word and web pages with hybrid search, reranking and checked citations." /></a>
+<a href="https://github.com/AkashGautam0001/ai-coding-agent-backend"><img src="assets/projects/coding-agent.svg" width="412" alt="AI Coding Agent: edits files and runs shell commands, each with human approval." /></a>
+</p>
 
-I'm a Software Engineer who likes the hard parts of production: money, real-time state, and AI that has to behave.
+<p align="center">
+<a href="https://github.com/AkashGautam0001/autonomous-code-reviewer"><img src="assets/projects/code-reviewer.svg" width="412" alt="Autonomous Code Reviewer: agents for bugs, security, refactors and tests. Can fail a CI run." /></a>
+<a href="https://github.com/AkashGautam0001/ragas-evaluation-engine"><img src="assets/projects/ragas.svg" width="412" alt="RAGAS Evaluation Engine: compares three chunking strategies and scores the answers." /></a>
+</p>
 
-- At **JPR Technosoft** I build **Feelzy**, a live consultation platform. I own its call billing, payments, payouts, and real-time chat and calls.
-- Shipped **AI features to production**: a subscription AI chat and an AI assistant for the admin team.
-- Raised call-billing accuracy from **~70% to ~99%** by fixing call-lifecycle and disconnect edge cases.
-- Outside work I build **open-source AI systems**: RAG with evaluation, agents with human approval, and an LLM gateway.
-- Interested in distributed systems, queues, real-time communication, and cloud infrastructure.
+<p align="center">
+<a href="https://github.com/AkashGautam0001/url-shortner-backend"><img src="assets/projects/url-shortener.svg" width="412" alt="URL Shortener: cached redirects, malicious-link checks, scoped API keys and click analytics." /></a>
+<a href="https://github.com/AkashGautam0001/airbnb-microservices"><img src="assets/projects/booking.svg" width="412" alt="Booking Platform: four TypeScript and Go services with Redis locks and idempotency keys." /></a>
+</p>
 
-> **How I work:** handle the failure cases first, measure what the AI actually does, and keep it simple enough to explain.
+### Contributions
 
-<br>
+<img src="https://www.akashgautam.in/api/contributions" width="100%" alt="My GitHub contributions over the last year, drawn as an animated landscape." />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=900&pause=1000&color=4F6BED&vCenter=true&repeat=false&width=400&height=40&lines=What+I+work+with" alt="What I work with" />
+### Tech stack
 
-<div align="center">
-  <img src="assets/tech-stack.svg" alt="Tech stack: JavaScript, TypeScript, Python, Go, Node.js, Express, FastAPI, Socket.IO, GraphQL, MongoDB, PostgreSQL, MySQL, Redis, Prisma, React, Next.js, Tailwind CSS, OpenAI, Claude, Anthropic, LangChain, LangGraph, Neo4j, AWS, Docker, Nginx, PM2, GitHub Actions, Linux" width="100%" />
-</div>
+<img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, Python, Node.js, Express, FastAPI, Socket.IO, BullMQ, GraphQL, OpenAI, Claude, LangChain, LangGraph, MCP, Ollama, LlamaIndex, Qdrant, ChromaDB, RAGAS, Neo4j, Hugging Face, MongoDB, PostgreSQL, MySQL, Redis, Prisma, React, Next.js, Tailwind CSS, AWS, Docker, Nginx, PM2, GitHub Actions, Linux" />
 
-I enjoy working across the whole system: APIs, queues and databases, real-time infrastructure, cloud deployments, and LLM pipelines.
+### Certifications and education
 
-<br>
+- [Neo4j & Generative AI](https://graphacademy.neo4j.com/c/b13a1943-35bc-4c41-bdce-47a74fbebc0c/), Neo4j, Dec 2026
+- [Claude with Amazon Bedrock](https://academy.claude.com/verify/1b119f590afe89296b8898568c12ef3d), Anthropic, Nov 2026
+- [Grokking the System Design Interview](https://www.designgurus.io/certificate/WyI2MzZiMWQwOTNiMjJmYWEzZTg5YjI0OTEiLCI2OWUzYTkwYWZlNWNkNDdiOWU1ODdlMDQiXQ==), Design Gurus, Aug 2026
+- B.Tech in Computer Science and Engineering, Sunderdeep Engineering College, 2021 – 2025
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=900&pause=1000&color=4F6BED&vCenter=true&repeat=false&width=400&height=40&lines=What+I%27m+building" alt="What I'm building" />
-
-| Project | What it does |
-| :--- | :--- |
-| [**QueryMind AI**](https://github.com/AkashGautam0001/querymind-ai) | RAG over PDFs, Word and web pages, with hybrid retrieval, reranking, evaluation and semantic caching. |
-| [**SmartSupport AI Agent**](https://github.com/AkashGautam0001/smart-support-ai-agent) | Support pipeline on Claude that screens for prompt injection, routes tickets and checks reply quality. |
-| [**AI Coding Agent**](https://github.com/AkashGautam0001/ai-coding-agent-backend) | LangGraph agent that edits files and runs commands, with human approval and audit logs. |
-| [**Online Judge**](https://github.com/AkashGautam0001/leetcode-microservices) | Code-judging microservices with BullMQ queues and sandboxed Docker execution. |
-| [**Booking Platform**](https://github.com/AkashGautam0001/airbnb-microservices) | TypeScript and Go services where a retried request can't double-book. |
-
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=900&pause=1000&color=4F6BED&vCenter=true&repeat=false&width=400&height=40&lines=Let%27s+connect" alt="Let's connect" />
-
-I'm open to **Software Engineer and Applied AI roles**, and always happy to talk about AI systems, distributed systems, or anything real-time.
-
-<a href="https://www.akashgautam.in"><img src="assets/links/portfolio.svg" height="32" alt="Portfolio" /></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/akashgautam01/"><img src="assets/links/linkedin.svg" height="32" alt="LinkedIn" /></a> &nbsp;&nbsp; <a href="mailto:akashgautam01584@gmail.com"><img src="assets/links/email.svg" height="32" alt="Email" /></a>
-
-<br>
-
-<div align="center">
-  <sub>Thanks for stopping by. Keep building, keep measuring.</sub>
-  <img src="assets/footer.svg" width="100%" alt="" />
-</div>
+Open to **Backend and Applied AI roles**. The fastest way to reach me is [email](mailto:akashgautam01584@gmail.com).
